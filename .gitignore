@@ -81,7 +81,7 @@ Thumbs.db
 ehthumbs.db
 
 # ===== Output captures =====
-# Screen recordings stay local — the README uses screenshot.jpg instead.
+# Screen recordings stay local — the README demo video is a GitHub upload.
 *.avi
 *.mp4
 output/
