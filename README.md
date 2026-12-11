@@ -1,8 +1,12 @@
+
+
+
 # Driver Drowsiness Detection
 
 Real-time driver drowsiness detection from a webcam. **Haar Cascades** locate the face and eyes, each eye crop is classified as `open` or `close` by an **EfficientNetV2-B3** model (transfer learning, Keras), and once the eyes stay closed past a threshold the app flashes a warning banner and plays an alarm sound.
 
 ## Demo
+https://github.com/user-attachments/assets/a78964a7-5149-4242-9f85-6cbc9572b958
 
 ![Drowsiness detected — both eyes classified as closed for 24 consecutive frames, alarm firing](screenshot.jpg)
 
