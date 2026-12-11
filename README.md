@@ -106,7 +106,7 @@ Copy the resulting `best.keras` into the project root to use it in the app.
 | `best.keras` | Trained model |
 | `assets/` | Evaluation results, confusion matrix, split and training log |
 | `haarcascade_*.xml` | Face and eye detectors |
-| `Fahh.mp3` | Alarm sound |
+| `alarm.wav` | Alarm sound (two-tone beep generated in code) |
 
 ## Limitations
 
