@@ -113,3 +113,11 @@ Copy the resulting `best.keras` into the project root to use it in the app.
 - Haar cascades struggle with steep head tilt, glasses and dim light.
 - Assumes a single driver in the frame.
 - Educational project, not a safety device.
+
+## Credits
+- **Dataset:** [MRL Eye Dataset](https://mrl.cs.vsb.cz/eyedataset) (R. Fusek, ISVC 2018, [doi:10.1007/978-3-030-03801-4_38](https://doi.org/10.1007/978-3-030-03801-4_38)), via its [Kaggle mirror](https://www.kaggle.com/datasets/tauilabdelilah/mrl-eye-dataset).
+- **Model:** [EfficientNetV2-B3](https://arxiv.org/abs/2104.00298) with ImageNet weights from [Keras Applications](https://keras.io/api/applications/).
+- **Face and eye detectors:** Haar cascades from [OpenCV](https://github.com/opencv/opencv/tree/4.x/data/haarcascades) (Intel License, see file headers).
+
+## License
+Code: MIT, see [LICENSE](LICENSE). The dataset is not included or covered.
